@@ -1,0 +1,42 @@
+# Local projects, editor state and build output
+.vscode/
+.idea/
+.pio/
+*.code-workspace
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Network settings, credentials and local overrides
+wifi_config.h
+secrets.h
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Device-specific records and duplicate / third-party material
+/31856/
+/ODrive-v0.5.1-Manual/
+/deng/ODriveUI/
+/deng/教学视频/
+/deng/资料/
+/deng/pid/
+/experiments/figures/svg/
+*.zip
+*.7z
+*.rar
+*.mp4
+*.xlsx
+*.exe
+*.bin
+*.elf
+*.hex
+*.launch

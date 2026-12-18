@@ -1,0 +1,7 @@
+﻿motor,board_id,axis,vel_gain,vel_integrator_gain,pos_gain,position_step_turn,persistence
+M2006 A1,M06-A,0,0.008,0.015,50.0,5.0,RAM candidate; not Flash verified
+M2006 A2,M06-A,1,0.0075,0.01,40.0,5.0,RAM candidate; not Flash verified
+M2006 B1,M06-B,0,0.0038,0.0075,2.7,5.0,RAM candidate; not Flash verified
+M2006 B2,M06-B,1,0.0038,0.0005,2.6,5.0,RAM candidate; not Flash verified
+M3508 A0,M08-S,0,0.05,0.01,2.15,1.0,Saved; reboot readback verified
+M3508 B1,M08-D,1,0.075,0.0125,1.9,1.0,Saved; reboot readback verified

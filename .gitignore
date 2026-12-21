@@ -14,6 +14,9 @@ Thumbs.db
 
 # Network settings, credentials and local overrides
 wifi_config.h
+link_key.h
+link_config.h
+gateway_config.h
 secrets.h
 .env
 .env.*

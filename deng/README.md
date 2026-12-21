@@ -12,6 +12,12 @@
 | [esp32_s3_m3508_single](esp32_s3_m3508_single/) | 单路板 M3508，axis0 | `DengFOC-M3508-Single` |
 | [esp32_s3_n16r8_slave](esp32_s3_n16r8_slave/) | 双路板 M3508，axis1 | `DengFOC-M3508-Dual` |
 
+The [`wabc_gateway/`](wabc_gateway/) example adds a W ESP32-S3 gateway and
+ESP-NOW nodes for A/B/C motor control, a unified web UI, low-load telemetry,
+and persistent cumulative-position records. It requires locally generated
+`link_key.h`, `link_config.h`, and `gateway_config.h` headers; the checked-in
+`*.example.h` files are templates only.
+
 `slave` 来自旧工程名。当前版本直接通过 UART 控制双路板的 axis1，已移除旧 SPI 转发功能。
 
 ## USB 调试工具

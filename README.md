@@ -15,6 +15,11 @@
 | [单路 M3508](deng/esp32_s3_m3508_single/) | 单路 | axis0 | GPIO18 | GPIO17 |
 | [双路板 M3508](deng/esp32_s3_n16r8_slave/) | 双路 | axis1 | GPIO17 | GPIO18 |
 
+For a multi-board wireless example that combines these controllers behind one
+ESP32-S3 gateway, see [`deng/wabc_gateway/`](deng/wabc_gateway/): W provides a
+SoftAP/web UI and ESP-NOW bridge for A (single M3508), B (two single-channel
+M2006 boards), and C (one M3508 on a dual-axis board).
+
 驱动板 TX 接 ESP32 RX，驱动板 RX 接 ESP32 TX，双方共地。两种 M3508 工程的引脚方向相反。三块 ESP32 独立工作，当前版本没有跨板同步功能。
 
 ## 编译与使用
